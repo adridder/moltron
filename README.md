@@ -8,6 +8,7 @@
 
 Try it now, just one click. Fully Open Source.
 
+Update 3/4/2026: We don't financially participate or endorse any crypto activity related to this project. If you participate in fan coins, do so at your own risk. The code is legit, and free.
 
 ## 📦 Installation
 
